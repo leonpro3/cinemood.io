@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<!-- Selam ben }Semih Çapan{ buda benim ilk projem -->
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                       <title> ✦  CineMood ✦ </title>
+	 <link rel="icon" type="image/png" href="resimler/logo.jpg">				  
+ 
+ <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="giris-sayfasi">
+  <div class="sayfa-kapsayici">
+  <button type="button" id="tema-btn" class="tema-butonu"> Açık Tema</button>
+    <p>Arama yapmayı bırak, <strong>modunu seç.</strong></p>
+    <hr>
+	 <header class="giris-baslik">
+			   
+					   
+                            <h1>CineMood</h1>
+ 
+ <nav class="ana-menu">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hakkinda.html">Hakkında</a>
+        <a href="kategoriler.html">Kategoriler</a>
+        <a href="liste.html">Film Listesi</a>
+        <a href="film-oner.html">Film Öner</a>
+	   
+		</nav>
+        </header>
+	<section id="liste" class="icerik-kutusu">
+	
+	                    <h2>Örnek Film Listesi</h2>
+    <table>
+	
+        <caption>Modlara Göre Popüler Öneriler</caption>
+        <thead>           
+  <tr> <th scope="col">Yapım Adı</th>
+        <th scope="col">Mod</th>
+        <th scope="col">Tür</th>
+        <th scope="col">Platform</th> </tr>
+        </thead>
+        <tbody>
+          
+  <tr> <td>~Inception</td>
+        <td>Beyin Yakan</td>
+        <td>Film</td>
+        <td>Netflix</td></tr>           
+  
+  <tr> <td>~Dark</td>
+        <td>Gece 02:00</td>
+        <td>Dizi</td>
+        <td>Netflix</td></tr>
+           
+  <tr>  <td>~The Boys</td>
+        <td>Kafa Yormasın</td>
+        <td>Dizi</td>
+        <td>Prime Video</td> </tr>
+        </tbody>
+        </table>
+		
+		</section>
+		<button type="button" id="arsiv-toggle-btn">Arşivi Gizle / Göster</button>
+		               <h3>Tüm Öneri Arşivi </h3>
+					   <div class="arama-ve-rastgele">
+    <input type="text" id="film-arama" placeholder="Film, dizi veya mod ara...">
+    <button type="button" onclick="rastgeleOner()">Rastgele Öner</button>
+</div>
+<p id="rastgele-sonuc"></p>
+                     <ul id="js-film-listesi"></ul>
+
+	<footer class="site-altbilgi">
+    <hr>
+    <h2 id="iletisim">İletişim ve Bağlantılar</h2>
+    <p><a href="https://www.imdb.com" target="_blank">IMDb Sitesine Git</a></p>
+    <p><a href="mailto:cinemood.3@gmail.com">Bana E-posta Gönder</a></p>
+</footer>
+</div>
+ <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"> </script>
+</body>
+</html>

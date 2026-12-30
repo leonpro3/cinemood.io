@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<!-- Selam ben }Semih Çapan{ buda benim ilk projem -->
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                       <title> ✦  CineMood ✦ </title>
+	 <link rel="icon" type="image/png" href="resimler/logo.jpg">				  
+ 
+ <link rel="stylesheet" href="style.css">
+
+</head>
+ 
+<body class="giris-sayfasi">
+  <div class="sayfa-kapsayici">
+  <button type="button" id="tema-btn" class="tema-butonu"> Açık Tema</button>
+    <p>Arama yapmayı bırak, <strong>modunu seç.</strong></p>
+    <hr>
+	 <header class="giris-baslik">
+			   
+					   
+                            <h1>CineMood</h1>
+ 
+ <nav class="ana-menu">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hakkinda.html">Hakkında</a>
+        <a href="kategoriler.html">Kategoriler</a>
+        <a href="liste.html">Film Listesi</a>
+        <a href="film-oner.html">Film Öner</a>
+	   
+		</nav>
+        </header>
+	<section id="oneri" class="icerik-kutusu">	
+<p id="form-mesaj"></p>	
+		                           <h2>Bize Film Öner</h2>
+		
+        <form>
+        <fieldset>
+	
+                              <legend>Öneri Bilgileri</legend>
+
+      <label for="ad">Adınız:</label><br>
+      <input type="text" id="ad" name="ad" placeholder="Adınızı yazın" required><br><br>
+
+      <label for="eposta">E-posta:</label><br>
+      <input type="email" id="eposta" name="eposta" required><br><br>
+
+      <label for="mod">Hangi Moda Uygun?</label><br>
+      <select id="mod" name="mod" required>
+          <option value="">Seçiniz</option>
+          <option value="gece">Gece 02:00</option>
+          <option value="beyin">Beyin Yakan</option>
+          <option value="kafa">Kafa Yormasın</option>
+      </select><br><br>
+
+     <label for="mesaj">Film/Dizi Adı ve Kısa Açıklama:</label><br>
+     <textarea id="mesaj" name="mesaj" rows="4" cols="30" maxlength="200"></textarea><br><br>
+
+      <input type="checkbox" id="onay" name="onay" value="evet" required>
+      <label for="onay">Bilgileri kontrol ettim.</label><br><br>
+
+      <button type="submit">Gönder</button>
+      <button type="reset">Temizle</button>
+      </fieldset>
+ </form>
+ </section>
+
+	<footer class="site-altbilgi">
+    <hr>
+    <h2 id="iletisim">İletişim ve Bağlantılar</h2>
+    <p><a href="https://www.imdb.com" target="_blank">IMDb Sitesine Git</a></p>
+    <p><a href="mailto:cinemood.3@gmail.com">Bana E-posta Gönder</a></p>
+</footer>
+</div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"> </script>
+</body>
+</html>

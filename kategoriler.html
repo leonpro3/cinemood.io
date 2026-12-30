@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<!-- Selam ben }Semih Çapan{ buda benim ilk projem -->
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                       <title> ✦  CineMood ✦ </title>
+	 <link rel="icon" type="image/png" href="resimler/logo.jpg">				  
+ 
+ <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="giris-sayfasi">
+  <div class="sayfa-kapsayici">
+   <button type="button" id="tema-btn" class="tema-butonu"> Açık Tema</button>
+    <p>Arama yapmayı bırak, <strong>modunu seç.</strong></p>
+    <hr>
+	 <header class="giris-baslik">
+			   
+					   
+                            <h1>CineMood</h1>
+ 
+ <nav class="ana-menu">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hakkinda.html">Hakkında</a>
+        <a href="kategoriler.html">Kategoriler</a>
+        <a href="liste.html">Film Listesi</a>
+        <a href="film-oner.html">Film Öner</a>
+	   
+		</nav>
+        </header>
+<section id="kategoriler" class="icerik-kutusu">
+
+                            <h2>Mod Kategorileri</h2>
+	<ul>
+  <li>  <p><em>Gece 02:00</em> - Karanlık ve gizemli yapımlar.<br></li>
+  <li>  <em>Beyin Yakan</em> - Ters köşe bilim kurgu filmleri.<br></li>
+  <li>  <em>Kafa Yormasın</em> - Çerezlik ve eğlenceli diziler.</p></li>
+    </ul>
+</section>
+
+						  <h3 id="oneri-baslik">Bir mod seç...</h3>
+						  
+						  
+						  
+						  
+			<div class="mood-butonlari">
+    <button type="button" class="mood-kart kart-gece" onclick="modSec('resimler/gece')">
+        <span class="mood-yazi">Gece 02:00</span>
+        <span class="mood-alt">Işıkları kapat, atmosferi hisset.</span>
+    </button>
+
+    <button type="button" class="mood-kart kart-gul" onclick="modSec('resimler/gul')">
+        <span class="mood-yazi">Beyin Yakan</span>
+        <span class="mood-alt">Son sahneye kadar tahmin edemeyeceksin.</span>
+    </button>
+
+    <button type="button" class="mood-kart kart-salon" onclick="modSec('resimler/salon')">
+        <span class="mood-yazi">Kafa Yormayan</span>
+        <span class="mood-alt">Beyni kapatıp izlemelik, çerezlik.</span>
+    </button>
+</div>
+
+
+
+
+
+<div id="oneri-kutusu" class="icerik-kutusu">
+  
+    <p id="oneri-aciklama">Yukarıdaki butonlardan birine tıklayarak bu akşamki önerini gör.</p>
+</div>
+
+	<footer class="site-altbilgi">
+    <hr>
+    <h2 id="iletisim">İletişim ve Bağlantılar</h2>
+    <p><a href="https://www.imdb.com" target="_blank">IMDb Sitesine Git</a></p>
+    <p><a href="mailto:cinemood.3@gmail.com">Bana E-posta Gönder</a></p>
+</footer>
+</div>
+ <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"> </script>
+</body>
+</html>
